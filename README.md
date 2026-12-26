@@ -32,9 +32,9 @@ It works across **67 Airbnb country domains** — `airbnb.com`, `airbnb.co.uk`, 
 
 [![Free Plan: 200 requests per month](https://img.shields.io/badge/Free%20tier-200%20requests%2Fmonth-blue?style=for-the-badge)](#pricing)
 
-The same scraper is also available on **Apify** and **RapidAPI**:
+The same scraper is also available on **Apify**:
 
-[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-blue)](https://apify.com/omkar-cloud/airbnb-scraper) [![Run on RapidAPI](https://img.shields.io/badge/Run%20on-RapidAPI-blue?logo=rapidapi)](https://rapidapi.com/OmkarCloud/api/airbnb-scraper5)
+[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-blue)](https://apify.com/omkar-cloud/airbnb-scraper)
 
 ## Example: Airbnb Room Data in One Request
 
